@@ -618,3 +618,135 @@ footer p {
         grid-template-columns: minmax(0, 1fr);
     }
 }
+/* Trips page */
+
+.rafting-trips .trips-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem 1.5rem;
+    padding: 1.25rem;
+    border-radius: 0.5rem;
+    background-color: #eef5f1;
+    color: #172d29;
+}
+
+.rafting-trips .trips-intro,
+.rafting-trips .trip-list,
+.rafting-trips .trip-comparison {
+    margin: 1.75rem 0;
+}
+
+.rafting-trips h1,
+.rafting-trips h2,
+.rafting-trips h3 {
+    margin: 0 0 0.75rem;
+    color: #0b3028;
+}
+
+.rafting-trips p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.rafting-trips .rafting-button {
+    display: inline-block;
+    justify-self: start;
+    padding: 0.7rem 1rem;
+    border-radius: 0.3rem;
+    background-color: #16483d;
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+
+.rafting-trips .rafting-button:hover {
+    background-color: #0b3028;
+    text-decoration: underline;
+}
+
+.rafting-trips :focus-visible {
+    outline: 3px solid #315ac5;
+    outline-offset: 3px;
+}
+
+.rafting-trips .trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.rafting-trips .rafting-card {
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    border: 1px solid #cbdad2;
+    border-radius: 0.5rem;
+    background-color: #fff;
+    color: #172d29;
+}
+
+.rafting-trips .rafting-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.rafting-trips .rafting-card-content {
+    padding: 1rem;
+}
+
+.rafting-trips .trip-details {
+    margin-bottom: 0.65rem;
+    color: #16483d;
+    font-weight: 700;
+}
+
+.rafting-trips .trip-table-scroll {
+    overflow-x: auto;
+}
+
+.rafting-trips .trip-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #172d29;
+}
+
+.rafting-trips .trip-table caption {
+    padding-bottom: 0.6rem;
+    text-align: left;
+}
+
+.rafting-trips .trip-table th,
+.rafting-trips .trip-table td {
+    padding: 0.75rem;
+    border: 1px solid #cbdad2;
+    text-align: left;
+}
+
+.rafting-trips .trip-table thead th {
+    background-color: #16483d;
+    color: #fff;
+}
+
+.rafting-trips .trip-table tbody tr:nth-child(odd) {
+    background-color: #eef5f1;
+}
+
+@media (max-width: 48rem) {
+    .rafting-trips .trips-intro {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .rafting-trips .trip-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 36rem) {
+    .rafting-trips .trip-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
