@@ -470,3 +470,151 @@ footer p {
         text-align: center;
     }
 }
+/* Home page */
+
+.rafting-home .home-hero {
+    position: relative;
+    margin: 0;
+}
+
+.rafting-home .home-hero img {
+    display: block;
+    width: 100%;
+    height: clamp(16rem, 42vw, 30rem);
+    object-fit: cover;
+}
+
+.rafting-home .home-hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max-content;
+    max-width: 90%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    transform: translate(-50%, -50%);
+    background-color: #0b3028;
+    color: #fff;
+    font-size: clamp(1.6rem, 5vw, 3rem);
+    text-align: center;
+}
+
+.rafting-home .home-actions,
+.rafting-home .home-offering-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.rafting-home .home-actions,
+.rafting-home .home-offerings {
+    margin: 1.75rem 0;
+}
+
+.rafting-home .home-newsletter,
+.rafting-home .home-trip-invitation {
+    padding: 1.25rem;
+    border-radius: 0.5rem;
+    background-color: #eef5f1;
+    color: #172d29;
+}
+
+.rafting-home h2,
+.rafting-home h3 {
+    margin: 0 0 0.75rem;
+    color: #0b3028;
+}
+
+.rafting-home .home-actions p {
+    margin: 0 0 1rem;
+}
+
+.rafting-home .home-newsletter form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.rafting-home .home-newsletter label {
+    font-weight: 700;
+    text-align: left;
+}
+
+.rafting-home .home-newsletter input {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 0.5rem;
+    padding: 0.65rem;
+    border: 1px solid #61786e;
+    border-radius: 0.25rem;
+    background-color: #fff;
+    color: #172d29;
+    font: inherit;
+}
+
+.rafting-home .rafting-button {
+    display: inline-block;
+    justify-self: start;
+    margin: 0;
+    padding: 0.7rem 1rem;
+    border: 0;
+    border-radius: 0.3rem;
+    background-color: #16483d;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.rafting-home .rafting-button:hover {
+    background-color: #0b3028;
+    text-decoration: underline;
+}
+
+.rafting-home :focus-visible {
+    outline: 3px solid #315ac5;
+    outline-offset: 3px;
+}
+
+.rafting-home .rafting-card {
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    border: 1px solid #cbdad2;
+    border-radius: 0.5rem;
+    background-color: #fff;
+    color: #172d29;
+}
+
+.rafting-home .rafting-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.rafting-home .rafting-card-content {
+    padding: 1rem;
+}
+
+.rafting-home .rafting-card-content p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+@media (max-width: 36rem) {
+    .rafting-home .home-actions,
+    .rafting-home .home-offering-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
